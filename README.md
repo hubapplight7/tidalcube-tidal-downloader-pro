@@ -62,3 +62,4 @@ Set your output profile before you download anything. Format, bitrate, filename 
 Tidalcube Tidal Downloader Pro is a third-party desktop utility and is not affiliated with or endorsed by Tidal. Tidal is a trademark of its respective owner. Download and use only content you are entitled to keep for personal offline listening.
 
 <!-- m:418cdf04f8 -->
+
